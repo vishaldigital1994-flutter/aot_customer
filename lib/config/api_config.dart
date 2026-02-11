@@ -1,6 +1,7 @@
 class ApiConfig {
   // ✅ Local backend IP + port
-  static const String baseIp = "http://192.168.31.113:3000";
+  //static const String baseIp = "http://192.168.31.113:3000";
+  static const String baseIp = "http://192.168.1.2:3000";
 
   // ✅ Base API URL (THIS WAS MISSING)
   static const String baseUrl = "$baseIp/api";
